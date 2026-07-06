@@ -1,0 +1,5 @@
+# pygame-ce (Community Edition) es un fork de pygame totalmente compatible
+# (se importa igual: `import pygame`) que ofrece soporte más rápido para
+# versiones recientes de Python. Si tu versión de Python ya tiene wheels
+# oficiales de "pygame", puedes usar esa librería en su lugar.
+pygame-ce>=2.5.0
